@@ -17,7 +17,7 @@
 <summary>개발 지식 정리</summary>
 
 - [Model Mapper 세팅](https://github.com/BOA-with-elephant/Header-backend/wiki/Setting-Model-Mapper)
-- [JPA와 DB 세팅하기](https://github.com/BOA-with-elephant/Header-backend/wiki/Development-Notes)
+- [Test Code 작성법](https://github.com/BOA-with-elephant/Header-backend/wiki/How-To-Write-Java-Test-Code)
 - [Spring Security 적용하기](https://github.com/BOA-with-elephant/Header-backend/wiki/Learning-Notes)
 - [예약 시스템 동기화](https://github.com/BOA-with-elephant/Header-backend/wiki/Code-Review-Guide)
 
