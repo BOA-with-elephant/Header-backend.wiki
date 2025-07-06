@@ -19,6 +19,7 @@
 - [Model Mapper 세팅](https://github.com/BOA-with-elephant/Header-backend/wiki/Setting-Model-Mapper)
 - [Test Code 작성법](https://github.com/BOA-with-elephant/Header-backend/wiki/How-To-Write-Java-Test-Code)
 - [예외 처리 전략](https://github.com/BOA-with-elephant/Header-backend/wiki/Exception-Handling-Strategy)
+- [JPA Repository](https://github.com/BOA-with-elephant/Header-backend/wiki/About-JPA-Repoitory)
 
 </details>
 
