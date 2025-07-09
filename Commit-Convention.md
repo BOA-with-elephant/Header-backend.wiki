@@ -13,7 +13,8 @@
     " [적절한 PREFIX] 업무 + 기능 "
     
 
-***상황별 PREFIX 정리*** 
+***상황별 PREFIX 정리***
+
 [CREATE]       Repository에 처음 올릴 때 사용
 
 [FEATURE]     새로운 기능 추가
