@@ -11,12 +11,18 @@
 
 </aside>
 
-***상황별 PREFIX 정리*** 
+***상황별 PREFIX 정리***
+
 [CREATE]       Repository에 처음 올릴 때 사용
+
 [FEATURE]     새로운 기능 추가
+
 [FIX]               오류를 고쳤거나 추가적인 코드 수정한 경우
+
 [RENAME]     파일 혹은 폴더명을 수정하는 경우
+
 [STYLE]          CSS 등과 관련해 자잘한 수정을 하는 경우
+
 [HOTFIX]       간단한 수정
 
 - Github에 지정한 Template 양식에 맞춰 작성하기
